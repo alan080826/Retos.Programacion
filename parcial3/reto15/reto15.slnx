@@ -1,7 +1,0 @@
-<Solution>
-  <Configurations>
-    <Platform Name="x64" />
-    <Platform Name="x86" />
-  </Configurations>
-  <Project Path="reto15/reto15.vcxproj" Id="700ee430-1e7f-492e-ad34-827812104d90" />
-</Solution>
